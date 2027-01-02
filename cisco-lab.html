@@ -57,6 +57,15 @@ a{color:#22d3ee}
 <li class="ok">Sales PC opens http://server: Successful</li>
 </ul>
 </div>
+  <div class="card">
+<h2>Security: SSH Remote Access</h2>
+<p>Configured SSH on R1 to replace insecure Telnet. Generated a 1024-bit RSA key, created a local admin user, and restricted VTY lines to SSH only.</p>
+<ul>
+<li class="ok">SSH login from PC0 192.168.1.100 to R1 192.168.1.1: Successful</li>
+<li class="ok">Verified with show ip ssh: SSH Enabled, version 1.99</li>
+<li class="no">Telnet access: Blocked by transport input ssh</li>
+</ul>
+</div>
 
 <div class="card">
 <h2>Skills Demonstrated</h2>
