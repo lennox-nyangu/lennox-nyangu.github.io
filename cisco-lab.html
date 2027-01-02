@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enterprise Office Network Lab | Lennox Nyangu</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#060d24;color:#e6edff}
+.wrap{max-width:1000px;margin:auto;padding:40px 20px}
+h1{color:#22d3ee;font-size:38px}
+h2{color:#a78bfa;margin-top:35px}
+.card{background:#0b1736;border:1px solid #1e3a8a;border-radius:16px;padding:22px;margin:18px 0}
+.tag{display:inline-block;background:#13265c;color:#67e8f9;padding:6px 12px;border-radius:20px;margin:4px;font-size:14px}
+li{margin:8px 0;line-height:1.6}
+.ok{color:#4ade80}.no{color:#f87171}
+a{color:#22d3ee}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a href="index.html">← Back to Portfolio</a>
+<h1>Enterprise Office Network Lab</h1>
+<p>A complete Cisco Packet Tracer office network for Bright Future Academy, with separate Accounts and Sales departments, central server services, and security controls.</p>
+
+<div>
+<span class="tag">Cisco Packet Tracer</span><span class="tag">VLANs</span>
+<span class="tag">Router-on-a-Stick</span><span class="tag">DHCP</span>
+<span class="tag">DNS</span><span class="tag">HTTP Server</span>
+<span class="tag">ACL Security</span>
+</div>
+
+<div class="card">
+<h2>Network Design</h2>
+<ul>
+<li>Accounts department: VLAN 10, network 192.168.1.0/24</li>
+<li>Sales department: VLAN 20, network 192.168.2.0/24</li>
+<li>Router-on-a-stick provides inter-VLAN routing</li>
+<li>Central server: 192.168.1.10</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Services Implemented</h2>
+<ul>
+<li>DHCP automatically assigns IP address, gateway, and DNS to clients</li>
+<li>DNS resolves <b>server</b> to 192.168.1.10 and <b>router</b> to 192.168.1.1</li>
+<li>HTTP web server hosts the Bright Future Academy intranet page at http://server</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Security: Extended ACL</h2>
+<p>Sales users can access the central server, but cannot access Accounts computers. This protects sensitive Accounts data while keeping shared services available.</p>
+<ul>
+<li class="ok">Sales PC ping server: Successful, 4/4 replies</li>
+<li class="no">Sales PC ping Accounts PC 192.168.1.100: Blocked, destination unreachable</li>
+<li class="ok">Sales PC opens http://server: Successful</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Skills Demonstrated</h2>
+<p>VLAN configuration, trunking, inter-VLAN routing, DHCP, DNS, web server administration, ACL design, and network troubleshooting.</p>
+</div>
+
+</div>
+</body>
+</html>
